@@ -1,0 +1,6 @@
+.gocache/
+.gomodcache/
+dist/
+*.exe
+resource.syso
+cmd/stopnet/resource.syso
